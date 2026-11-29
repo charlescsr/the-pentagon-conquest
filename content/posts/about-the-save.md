@@ -53,3 +53,35 @@ Given the main trophy is the Copa Libertadores, Argentina and Brazil are definit
 This is fairly straightforward with adding the big leagues like England, Spain, Germany and Italy. France is just added in there in case there is the off chance of being hired by PSG. That's all
 
 ## This is going to be a struggle and a drag all in one and a test of my patience if things don't click. Let's see what happens
+
+
+# Update (Nov 2026)
+
+I never touched this challenge after how poor FM26 really was and it felt like Indonesia was a dead end. So I figured we have to do this more ruthlessly and better.
+
+## So here's the skinny
+
+FM27 has been out for a good while now and I honestly do love it much more and I figured let's really start and see this challenge through. So we're back here ready to do it properly from scratch with nothing to our name.
+
+## What have I set up
+
+### Asia
+
+The main clubs to monitor in the AFC CL are namely Saudi Arabia, Japan, South Korea, Qatar, UAE and Australia. UAE and Saudi are officially are licensed in FM27 now so that helps our cause for sure(And if I need to send players away in any other save games I may have). I see the reputation setup places as Japan, South Korea so those two alone will be deep(3 tiers in Japan and 2 in South Korea) and the rest will all be just the first division
+
+### Africa
+
+The continent I most likely would like to start in given the options and the intrigue of it all because I never know a lot about the clubs there. So Egypt, Tunisia, Morocco and South Africa will be involved here till the second tier at the very least to make sure I can get a foot in and maybe use the desperation of those clubs to get a start somehow(Sounds harsh yes but I need a way in since there's no badges next to my name here when I start out)
+
+### Europe
+
+This has not changed. It will be all the big leagues: England, Spain, Germany, Italy and France(Only for PSG).
+
+### South America and North America
+
+Nothing has changed here either. It will be the Mexican League and MLS for NA and Argentina and Brasil for SA.
+
+So with that out of the way:
+
+# Let's become a Football Manager Mr. Worldwide
+
